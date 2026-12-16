@@ -151,7 +151,22 @@ source("TDM-Vanco/tests/regression.R")
 ## 책
 
 『약동학 with R』, 배균섭 (울산대학교 의과대학 · 서울아산병원).
-3부 17장. 책은 별도로 출간됩니다.
+3부 17장. 판매처는 다음과 같습니다.
+
+한글판
+
+| 형식 | ISBN | 판매처 | 다른 판매처 |
+|---|---|---|---|
+| 전자책(PDF) | 979-11-222412-4-2 | [유페이퍼](https://acct.upaper.kr/content/1227314) | [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769564), [YES24](https://www.yes24.com/product/goods/200774885), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406097297) |
+| 종이책 | 979-11-222412-7-3 | [부크크](https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7) | [교보문고](https://product.kyobobook.co.kr/detail/S000222034368), [YES24](https://www.yes24.com/product/goods/199841302), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406637041) |
+| 양장본 | 979-11-222955-2-8 | [교보문고](https://product.kyobobook.co.kr/detail/S000221982674) |  |
+
+영문판
+
+| 형식 | ISBN | 판매처 |
+|---|---|---|
+| 종이책(paperback) | 979-11-222587-8-3 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) |
+| 양장본(hardcover) | 979-11-222955-5-9 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
 
 연습문제 해답이 필요하거나 오류를 발견하면 **ksbae@acr.kr** 로 연락 주십시오.
 

@@ -175,7 +175,22 @@ source("TDM-Vanco/tests/regression.R")
 
 『약동학 with R』 (*Pharmacokinetics with R*), Kyun-Seop Bae (University of Ulsan
 College of Medicine · Asan Medical Center). Three parts, seventeen chapters.
-The book is published separately.
+The book is sold at the bookstores below.
+
+English edition:
+
+| Format | ISBN | Bookstore |
+|---|---|---|
+| Paperback | 979-11-222587-8-3 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) |
+| Hardcover | 979-11-222955-5-9 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
+
+Korean edition:
+
+| Format | ISBN | Bookstore | Also at |
+|---|---|---|---|
+| E-book (PDF) | 979-11-222412-4-2 | [Upaper](https://acct.upaper.kr/content/1227314) | [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769564), [YES24](https://www.yes24.com/product/goods/200774885), [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406097297) |
+| Paperback | 979-11-222412-7-3 | [Bookk](https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7) | [Kyobo](https://product.kyobobook.co.kr/detail/S000222034368), [YES24](https://www.yes24.com/product/goods/199841302), [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406637041) |
+| Hardcover | 979-11-222955-2-8 | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982674) |  |
 
 For the solutions to the exercises, or to report an error, write to
 **ksbae@acr.kr**.
