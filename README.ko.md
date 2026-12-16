@@ -165,6 +165,7 @@ source("TDM-Vanco/tests/regression.R")
 
 | 형식 | ISBN | 판매처 |
 |---|---|---|
+| 전자책(Kindle) | 979-11-222587-5-2 | [Amazon](https://www.amazon.com/dp/B0H287F3C4) |
 | 종이책(paperback) | 979-11-222587-8-3 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) |
 | 양장본(hardcover) | 979-11-222955-5-9 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
 

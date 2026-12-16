@@ -181,6 +181,7 @@ English edition:
 
 | Format | ISBN | Bookstore |
 |---|---|---|
+| E-book (Kindle) | 979-11-222587-5-2 | [Amazon](https://www.amazon.com/dp/B0H287F3C4) |
 | Paperback | 979-11-222587-8-3 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) |
 | Hardcover | 979-11-222955-5-9 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
 
