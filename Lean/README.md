@@ -6,6 +6,12 @@ Eq. 7.6 now includes the unique global maximum for positive input, for either or
 
 Open a chapter to see the Lean file for this book. Follow a theorem name to the first line of its proof in the [shared library](https://github.com/AMC-CPT/Lean/tree/3ea9a0009b87d4009b37d2575437e2d4544f4675). The 14 chapters refer to 101 distinct library theorems, counting each theorem once across chapters.
 
+## Chapter 8 supplement · Repeated roots and observable modes
+
+[The additional proofs](PKwR/Chapter08.lean#L56) concern mammillary models with central elimination and strictly positive transfers in both directions. Every real root of the three-compartment characteristic polynomial is simple even for equal return rates (`three_simple`). In four compartments a multiple real root occurs exactly when all three return rates coincide at c. The root −c then has multiplicity two (`four_multiple_iff`, `four_double`).
+
+Equal return rates lead to cancellation in the central transfer function. In three compartments, summing the peripheral amounts gives the same central equation (`equal_return_lumping`). This explains why some determinant roots do not appear as poles in measurements of the central compartment.
+
 ## Check the proofs
 
 Install Elan, Git and Python 3.9 or later. If you already have this repository, start on the third line from its `Lean` directory.
