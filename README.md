@@ -18,6 +18,8 @@ the book is in preparation, and its code is already here: `En/` holds the same
 snippets with the comments, labels and messages in English, together with their
 own frozen output and figures (see [below](#en-the-english-edition)).
 
+**[Proofs in Lean 4](Lean/README.md)** lists the selected equations and theorems by chapter and shows how to check them locally.
+
 ## What is here
 
 | Folder | Contents |
