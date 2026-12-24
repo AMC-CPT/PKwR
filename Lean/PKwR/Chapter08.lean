@@ -14,8 +14,17 @@ alias laplace_factor := Series.laplace_factor
 alias flux_negative := Series.flux_negative
 alias mammillary_roots := Series.mammillary_roots
 
+/- 8.5–8.7 · Constant infusion with an initial dose and first-order absorption / 초기량과 일차 흡수가 있는 정속 주입 -/
+alias infusion_solution := Series.infusion_solution
+alias infusion_absorption := Series.infusion_absorption
+
 /- 8.8 · Equal rates with initial amount and infusion / 초기량과 지속 입력이 있는 동일 속도 모형 -/
 alias infusion_equal := Series.infusion_equal
+
+/- 8.11–8.12, 8.19–8.21 · Two-compartment inverse and three-compartment determinant and adjugate / 두 구획 역행렬과 세 구획 특성다항식 및 수반행렬 -/
+alias two_pool_resolvent := Series.two_pool_resolvent
+alias three_pool_polynomial := Series.three_pool_polynomial
+alias three_pool_adjugate := Series.three_pool_adjugate
 
 /-- PKwR 8.1. A repeated rate requires zero outward transfer. -/
 theorem repeated_rate {k10 k12 k21 : ℝ} (h10 : 0 < k10) (h12 : 0 ≤ k12)

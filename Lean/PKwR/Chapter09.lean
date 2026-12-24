@@ -10,6 +10,10 @@ alias linear_trapezoid := Series.linear_trapezoid
 alias exponential_trapezoid := Series.exponential_trapezoid
 alias auc_tail := Series.auc_tail
 
+/- 9.5, 9.7 · Exponential first-moment tail and mean residence time after bolus / 지수 소실의 말단 AUMC와 일시 투여 후 평균체류시간 -/
+alias aumc_tail := Series.aumc_tail
+alias bolus_residence := Series.bolus_residence
+
 /- 9.12–9.13 · Unequal times, covariance terms and unbiased Bailer variance / 불균일한 시점, 공분산과 Bailer 분산의 비편향성 -/
 alias trapezoid_weights := Series.trapezoid_weights
 alias weighted_covariance := Series.weighted_covariance

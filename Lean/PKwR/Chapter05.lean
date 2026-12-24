@@ -13,6 +13,9 @@ alias half_life_rounding := Series.half_life_rounding
 alias steady_state_mm := Series.steady_state_mm
 alias power_model := Series.power_model
 
+/- 5.9 · Dose proportionality bounds on the exponent / 용량 비례성과 지수의 허용 구간 -/
+alias dose_power_bounds := Series.dose_power_bounds
+
 example : 0.693 < Real.log 2 := by
   linarith [half_life_rounding.1]
 
