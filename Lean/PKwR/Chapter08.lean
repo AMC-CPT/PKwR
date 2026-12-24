@@ -26,6 +26,11 @@ alias two_pool_resolvent := Series.two_pool_resolvent
 alias three_pool_polynomial := Series.three_pool_polynomial
 alias three_pool_adjugate := Series.three_pool_adjugate
 
+/- 8.16–8.18 · Two compartments with simultaneous bolus, infusion and absorption, including mass balance / 일시 투여·정속 주입·흡수를 결합한 2구획 해와 질량수지 -/
+alias forced_modes := Series.forced_modes
+alias mixed_two_pool := Series.mixed_two_pool
+alias mixed_pool_balance := Series.mixed_pool_balance
+
 /-- PKwR 8.1. A repeated rate requires zero outward transfer. -/
 theorem repeated_rate {k10 k12 k21 : ℝ} (h10 : 0 < k10) (h12 : 0 ≤ k12)
     (h21 : 0 < k21) :
