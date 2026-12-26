@@ -195,8 +195,9 @@ Korean edition:
 | Paperback | 979-11-222412-7-3 | [Bookk](https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7) | [Kyobo](https://product.kyobobook.co.kr/detail/S000222034368), [YES24](https://www.yes24.com/product/goods/199841302), [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406637041) |
 | Hardcover | 979-11-222955-2-8 | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982674) |  |
 
-For the solutions to the exercises, or to report an error, write to
-**ksbae@acr.kr**.
+The solutions to the exercises are not in the book and they are not here.
+Instructors may request them from **ksbae@acr.kr**. Anyone who finds an error is
+welcome to report it to the same address.
 
 ## License
 

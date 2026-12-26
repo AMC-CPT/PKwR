@@ -171,7 +171,8 @@ source("TDM-Vanco/tests/regression.R")
 | 종이책(paperback) | 979-11-222587-8-3 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) |
 | 양장본(hardcover) | 979-11-222955-5-9 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
 
-연습문제 해답이 필요하거나 오류를 발견하면 **ksbae@acr.kr** 로 연락 주십시오.
+연습문제 해답은 책에도 이 저장소에도 싣지 않았습니다. 교수자께서는 **ksbae@acr.kr** 로
+요청해 주십시오. 오류를 발견하신 분은 누구든지 같은 주소로 알려 주십시오.
 
 ## 라이선스
 
